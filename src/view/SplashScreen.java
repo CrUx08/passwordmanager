@@ -21,8 +21,9 @@ public class SplashScreen extends JFrame {
         panel.setBackground(Color.BLACK);
 
         // Animated GIF
-        ImageIcon gif = new ImageIcon("assets/crux.gif");
-        JLabel imageLabel = new JLabel(gif);
+        ImageIcon gif = new ImageIcon(
+    getClass().getResource("/assets/crux.gif")
+);        JLabel imageLabel = new JLabel(gif);
         imageLabel.setHorizontalAlignment(SwingConstants.CENTER);
 
         // Branding
